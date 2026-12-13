@@ -58,7 +58,7 @@ Aspiring Data Engineer with a strong foundation in Computer Science and a passio
     <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
   </a>
   
-  <a href="https://github.com/Vicky143-s" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.instagram.com/hema__vicky_143?avpt=MTMzeXJwMDAzNXNxbQ==" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
   </a>
   <a href="https://github.com/Vicky143-s" target="_blank" rel="noopener noreferrer">
