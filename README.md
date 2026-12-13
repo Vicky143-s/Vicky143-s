@@ -48,7 +48,6 @@
 <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vicky143-s&layout=compact&theme=merko&hide_border=true" />
 
 </div>
-
 ## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
@@ -67,8 +66,14 @@
 
 ## 📫 CONNECT WITH ME
 
-- GitHub: https://github.com/Vicky143-s
-- Email: vv542385@gmail.com
+<p align="left">
+  <a href="https://github.com/Vicky143-s" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
+  <a href="mailto:vv542385@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
+  </a>
+</p>
 
 ---
 
