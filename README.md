@@ -50,11 +50,19 @@ Aspiring Data Engineer with a strong foundation in Computer Science and a passio
 ## 📫 CONNECT WITH ME
 
 <p align="left">
+   
+  <a href="www.linkedin.com/in/hemanathan-b-288b09432" target="_blank" rel="noopener noreferrer">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="Linkedin" />
+  </a>
+  <a href="https://www.instagram.com/hema__vicky_143?avpt=MTMzeXJwMDAzNXNxbQ==">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
+  </a>
+  
+  <a href="https://github.com/Vicky143-s" target="_blank" rel="noopener noreferrer">
+    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
+  </a>
   <a href="https://github.com/Vicky143-s" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-  </a>
-  <a href="mailto:vv542385@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
   </a>
 </p>
 
