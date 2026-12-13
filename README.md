@@ -16,21 +16,6 @@
 
 Aspiring Data Engineer with a strong foundation in Computer Science and a passion for data-driven technologies. Focused on building efficient data solutions, developing technical expertise, and exploring modern data engineering tools.
 
-## 🧰 TECHNICAL SKILLS
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
-  <img src="https://img.shields.io/badge/Big%20Data-1A202C?style=for-the-badge&logo=apachehadoop&logoColor=66CCFF" alt="Big Data" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZGOTkwMCI+PHBhdGggZD0iTTE5LjM1IDEwLjA0QTcuNDkgNy40OSAwIDAgMCAxMiA0QzkuMTEgNCA2LjYgNS42NCA1LjM1IDguMDRBNS45OTQgNS45OTQgMCAwIDAgMCAxNGMwIDMuMzEgMi42OSA2IDYgNmgxM2MyLjc2IDAgNS0yLjI0IDUtNSAwLTIuNjQtMi4wNS00Ljc4LTQuNjUtNC45NnoiLz48L3N2Zz4=" alt="AWS" />
-  <img src="https://img.shields.io/badge/ETL%20%26%20Data%20Pipelines-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="ETL & Data Pipelines" />
-  <img src="https://img.shields.io/badge/Database%20Management-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="Database Management" />
-  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git & GitHub" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Data%20Processing-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Data Processing" />
-</p>
-
 ## 🛠️ TECH STACK
 
 <p align="left">
