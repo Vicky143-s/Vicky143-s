@@ -51,7 +51,7 @@ Aspiring Data Engineer with a strong foundation in Computer Science and a passio
 
 <p align="left">
    
-  <a href="www.linkedin.com/in/hemanathan-b-288b09432" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.linkedin.com/in/hemanathan-b-288b09432" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="Linkedin" />
   </a>
   <a href="mailto:vv542385@gmail.com" target="_blank" rel="noopener noreferrer">
